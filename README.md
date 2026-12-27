@@ -17,7 +17,7 @@ Each lab documents what I built, the commands I used, what each command does, an
 | # | Lab | Status |
 |---|-----|--------|
 | 1 | Network troubleshooting ladder (ipconfig, ping, tracert, nslookup) | Done |
-| 2 | Extreme X440-G2 setup: console access, IP, SSH | Planned |
+| 2 | Extreme X440-G2 setup: console access, IP, SSH | Done |
 | 3 | VLANs | Planned |
 | 4 | Trunk links between switches | Planned |
 | 5 | DHCP server on Proxmox | Planned |
